@@ -21,6 +21,20 @@ pip install -r requirements.txt
 cp .env.example .env   # then add your API key(s); .env is gitignored
 ```
 
+## Data
+
+The corpus is open-access PubMed Central articles (CC0 / CC BY / CC BY-NC only) plus
+public-domain CDC MMWR articles and SAMHSA reports. Raw files are gitignored; every document
+is listed in [data/sources.csv](data/sources.csv) and can be re-downloaded:
+
+```bash
+python -m scripts.download_pmc --limit 5       # quick test run
+python -m scripts.download_pmc                 # full PubMed Central download
+python -m scripts.download_reports             # CDC + SAMHSA reports from data/report_urls.csv
+```
+
+Re-running is safe: files already on disk are skipped.
+
 ## Development
 
 ```bash

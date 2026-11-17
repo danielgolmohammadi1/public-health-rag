@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+<!-- A trimmed-down version of what NCBI efetch returns for one PMC article. -->
+<pmc-articleset>
+  <article article-type="research-article" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ali="http://www.niso.org/schemas/ali/1.0/">
+    <front>
+      <article-meta>
+        <article-id pub-id-type="pmid">12345678</article-id>
+        <article-id pub-id-type="pmcid">PMC1234567</article-id>
+        <title-group>
+          <article-title>Retention in <italic>buprenorphine</italic> treatment: a cohort study</article-title>
+        </title-group>
+        <pub-date pub-type="epub">
+          <day>5</day>
+          <month>3</month>
+          <year>2023</year>
+        </pub-date>
+        <permissions>
+          <license xlink:href="https://creativecommons.org/licenses/by/4.0/">
+            <ali:license_ref specific-use="textmining">https://creativecommons.org/licenses/by/4.0/</ali:license_ref>
+            <license-p>This article is distributed under the terms of the CC BY license.</license-p>
+          </license>
+        </permissions>
+      </article-meta>
+    </front>
+    <body>
+      <sec><title>Introduction</title><p>BODY_PLACEHOLDER</p></sec>
+    </body>
+    <back>
+      <ref-list><ref><mixed-citation>Some reference.</mixed-citation></ref></ref-list>
+    </back>
+  </article>
+</pmc-articleset>

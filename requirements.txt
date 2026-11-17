@@ -1,6 +1,9 @@
 # Pinned versions. Heavier libraries (LlamaIndex, ChromaDB, sentence-transformers,
 # Streamlit, RAGAS) are added in the milestone that first uses them.
 
+# Data download (Milestone 2)
+requests==2.34.2
+
 # Config + secrets
 python-dotenv==1.2.4
 PyYAML==6.0.3
