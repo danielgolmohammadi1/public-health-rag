@@ -1,0 +1,10 @@
+# Pinned versions. Heavier libraries (LlamaIndex, ChromaDB, sentence-transformers,
+# Streamlit, RAGAS) are added in the milestone that first uses them.
+
+# Config + secrets
+python-dotenv==1.2.4
+PyYAML==6.0.3
+
+# Dev tools
+pytest==9.2.0
+ruff==0.17.5

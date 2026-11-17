@@ -1,0 +1,25 @@
+# Non-secret settings. API keys go in .env, never here.
+# Any key below can be overridden with an env var, e.g. LLM_PROVIDER=anthropic.
+
+llm:
+  provider: ollama            # anthropic | openai | ollama
+  models:
+    anthropic: claude-haiku-5-5
+    openai: gpt-4o-mini
+    ollama: llama3.1:8b
+  temperature: 0.0
+
+embeddings:
+  model: BAAI/bge-small-en-v1.5   # free, runs on CPU
+
+chunking:
+  chunk_size: 512     # tokens
+  chunk_overlap: 50
+
+retrieval:
+  top_k: 5
+
+paths:
+  raw_data: data/raw
+  index: data/index
+  sources_manifest: data/sources.csv
