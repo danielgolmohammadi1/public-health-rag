@@ -1,5 +1,8 @@
 # Grading rules (written before running any questions)
 
+## Review (added after grading)
+Graded independently by Daniel and by an AI assistant (Claude, in a separate chat, without seeing Daniel's verdicts) against the retrieved source passages. Verdicts agreed on all 21 questions.
+
 ## correct
 - Y: all key parts of the expected answer are right, nothing wrong added.
 - Partial: at least half the key parts right, or a required caveat missing (q10, q21), or only some documents used (q05), or correct but incomplete (e.g. q20 giving only the full-dataset size).

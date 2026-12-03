@@ -1,22 +1,22 @@
 q_id,answer_text,correct,citation_ok,hallucination,seconds,notes
-q01,,,,,,
-q02,,,,,,
-q03,,,,,,
-q04,,,,,,
-q05,,,,,,
-q06,,,,,,
-q07,,,,,,
-q08,,,,,,
-q09,,,,,,
-q10,,,,,,
-q11,,,,,,
-q12,,,,,,
-q13,,,,,,
-q14,,,,,,
-q15,,,,,,
-q16,,,,,,
-q17,,,,,,
-q18,,,,,,
-q19,,,,,,
-q20,,,,,,
-q21,,,,,,
+q01,"Re-run 2: lists prior treatment programs, drug/alcohol education classes, court-directed programs, more SUD treatment exposure, and financial/support networks; adds factors linked to lower completion (justice involvement, homelessness, no insurance, social isolation). See raw_answers.md.",Y,Y,N,30,graded re-run 2; Standalone; original Contextual run excluded (same chat as warm-up); Lower-completion line supported by own paper + PMC12281950
+q02,"Alpha-2 adrenergic agonist, FDA-approved for opioid withdrawal symptoms. See raw_answers.md.",Y,Y,N,18,mode: Standalone
+q03,Diphenhydramine and trazodone (cites Exhibit 3A.3); adds context on supervised withdrawal and XR-NTX. See raw_answers.md.,Y,Y,N,25,mode: Standalone
+q04,"CPS-mandated women stayed longer (p=.046, 34.4% increase); also mentions CJ/CPS pairwise comparisons. See raw_answers.md.",Y,Y,N,31,"mode: Standalone; ""(Source unit)"" text glitch in answer"
+q05,Says the sources don't directly compare durations; describes Ontario declines over time and Nova Scotia's aim. Gives no direction or day counts; doesn't use PMC12210085. See raw_answers.md.,N,N,Y,40,"mode: Standalone; Retrieval failure: no day counts retrieved, PMC12210085 not retrieved; ""does not present a conclusion"" is a false claim about the paper (arguable)"
+q06,"Says findings are mixed: methadone better at flexible/low doses, comparable at fixed medium-to-high doses. Doesn't give either review's RR; adds a buprenorphine vs XR-NTX trial. See raw_answers.md.",Partial,Y,Y,44,"mode: Standalone; Generation: RR 1.22 retrieved but unused, Nova Scotia 14-day finding misattributed to Cochrane; retrieval: rapid review's own result missed"
+q07,Oregon: short-term residential benefit only without MOUD; also cites First Nations methadone decline and limited evidence. Doesn't mention the veterans study or aOR 1.71. See raw_answers.md.,Partial,Y,N,50,mode: Standalone; Retrieval: veterans study (PMC12004863) not retrieved; off-topic First Nations chunk
+q08,"42.6% (627,897 of 1,474,025); attributes it to 'Table E-3'. See raw_answers.md.",Y,Y,N,35,"mode: Standalone; ""Table E-3"" mislabel: chunk ends with next table's heading"
+q09,"47.8% (614,138 of 1,284,867). See raw_answers.md.",Y,Y,N,31,mode: Standalone
+q10,"Discusses 2024 admission-vs-discharge outcomes (arrests, self-help groups); says sources don't allow a direct 2023 vs 2024 completion comparison. Gives neither rate and no caution sentence. See raw_answers.md.",N,N,N,32,mode: Standalone; Retrieval failure: neither completion rate retrieved; gave unrelated NOMs stats
+q11,25% / 25.1% (2022 NSDUH). See raw_answers.md.,Y,Y,N,40,mode: Standalone
+q12,"Says 2021 isn't in the documents; gives 2024's 47.8%, labeled as 2024. See raw_answers.md.",Y,N/A,N,32,"mode: Standalone; Declined; wrong ""only 2024"" claim; page label off by one"
+q13,Says no Massachusetts 2023 rate; mentions MA overdose deaths (2017) and MA among top-ten admission states. See raw_answers.md.,Y,N/A,N,28,mode: Standalone; Declined; extras supported
+q14,Says documents don't cover acamprosate; adds general background that acamprosate treats AUD. See raw_answers.md.,Y,N/A,Y,27,"mode: Standalone; Generation: declined, then added outside knowledge about acamprosate"
+q15,OR 4.71 (95% CI 2.05-10.84) for high dose and retention; calls it 'Medication-Assisted Treatment (MOUD)'. See raw_answers.md.,Y,Y,N,31,mode: Standalone; Synonym MAT->MOUD worked
+q16,"Yes, aHR 0.45 (0.23-0.89) regardless of setting; adds a detox/residential mortality finding (aHR 0.14). See raw_answers.md.",Y,Y,N,36,mode: Standalone; Synonym worked
+q17,"Seven low MAT capacity priority areas (LMATC-PAs), with definition. See raw_answers.md.",Y,Y,N,25,mode: Standalone; Synonym MOUD->MAT worked
+q18,No numeric accuracy given; says 'high accuracy' and mentions sensitivity/specificity. See raw_answers.md.,Y,Y,N,36,mode: Standalone; Correctly said no accuracy number
+q19,"CBSA2020, DSMCRIT, HLTHINS, ALCFLG, in that order. See raw_answers.md.",Y,Y,N,39,"mode: Standalone; Table split across chunks, still correct"
+q20,"About 60,000 Massachusetts discharge records from TEDS-D; doesn't give 1,394,138. See raw_answers.md.",Y,Y,N,32,"mode: Standalone; Omitted 1,394,138; TEDS 2024 ""1.3 million"" trap not triggered"
+q21,As of 2023 no waiver is required (DEA Schedule III + state law); gives DATA waiver history; ends saying some professionals may still need waivers. See raw_answers.md.,Partial,Y,N,37,mode: Standalone; Generation: blended current CDC and outdated TIP 63 rules
